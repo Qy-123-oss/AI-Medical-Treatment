@@ -1,0 +1,11 @@
+{
+  "name": "ai-medical-visualization",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs",
+    "import-sql": "node scripts/import-medical-sql.mjs"
+  }
+}

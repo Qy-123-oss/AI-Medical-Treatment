@@ -1,0 +1,358 @@
+{
+  "appointments": [
+    {
+      "id": 2,
+      "username": "QianYue",
+      "idCard": "A001",
+      "gender": "Female",
+      "age": 20,
+      "phone": "",
+      "symptoms": "headache fever",
+      "department": "Orthopedics",
+      "date": "2026-05-29",
+      "time": "09:00",
+      "doctorName": "Dr. Wang Fei",
+      "status": "Booked",
+      "queueNo": 1,
+      "aiSuggestion": {
+        "disease": "Headache / Dizziness",
+        "confidence": 96,
+        "riskLevel": "Routine",
+        "warning": "Emergency risk assessment: no obvious emergency-priority warning signs were detected. You may book a regular appointment based on the recommended department.",
+        "matchedKeywords": [
+          "fever",
+          "headache"
+        ],
+        "recommendedDepartments": [
+          "Neurology",
+          "General Internal Medicine",
+          "Emergency Department",
+          "Fever Clinic",
+          "Respiratory Medicine"
+        ],
+        "primaryDepartment": "Neurology",
+        "reasoning": "Headache, dizziness, or migraine-like wording is grouped as neurological symptoms.",
+        "advice": "Headache and dizziness may relate to blood pressure, neurology, vestibular issues, sleep, or stress. Sudden severe headache or limb weakness needs urgent care.",
+        "doctors": [
+          {
+            "doctorName": "Dr. Fan Xin Ying",
+            "hospital": "Eastern Theater Command General Hospital",
+            "department": "Neurology",
+            "cases": 1
+          },
+          {
+            "doctorName": "Dr. Cao Bing",
+            "hospital": "Tianjin Second People's Hospital",
+            "department": "Neurology",
+            "cases": 1
+          },
+          {
+            "doctorName": "Dr. Yang Shen",
+            "hospital": "Wuhu First People's Hospital",
+            "department": "Neurology",
+            "cases": 1
+          },
+          {
+            "doctorName": "Dr. Zhang Chen",
+            "hospital": "Lu'an Traditional Chinese Medicine Hospital",
+            "department": "General Internal Medicine",
+            "cases": 9
+          },
+          {
+            "doctorName": "Dr. Zhang Kai",
+            "hospital": "Lu'an Traditional Chinese Medicine Hospital",
+            "department": "General Internal Medicine",
+            "cases": 7
+          },
+          {
+            "doctorName": "Dr. Wei Yong Jian",
+            "hospital": "Jiamusi Central Hospital",
+            "department": "General Internal Medicine",
+            "cases": 4
+          }
+        ],
+        "relatedCases": [],
+        "disclaimer": "Triage guidance is for preliminary routing in this course project only and does not replace an in-person diagnosis by a licensed clinician."
+      },
+      "createdAt": "2026-05-26T06:59:40.825Z"
+    }
+  ],
+  "consultations": [
+    {
+      "id": 3,
+      "question": "I have fever, chills, and cough. Which department should I choose?",
+      "patientName": "QianYue",
+      "result": {
+        "disease": "Respiratory Infection / Cold",
+        "confidence": 96,
+        "riskLevel": "Routine",
+        "warning": "Emergency risk assessment: no obvious emergency-priority warning signs were detected. You may book a regular appointment based on the recommended department.",
+        "matchedKeywords": [
+          "chills",
+          "cough",
+          "fever"
+        ],
+        "recommendedDepartments": [
+          "Respiratory Medicine",
+          "General Internal Medicine",
+          "Fever Clinic",
+          "Infectious Disease"
+        ],
+        "primaryDepartment": "Respiratory Medicine",
+        "reasoning": "Cough, sore throat, and congestion form a respiratory-infection pattern.",
+        "advice": "Monitor temperature, cough duration, breathing, and throat symptoms. Further labs may be needed if symptoms persist.",
+        "doctors": [
+          {
+            "doctorName": "Dr. Zhu Jun Sheng",
+            "hospital": "Heze Traditional Chinese Medicine Hospital",
+            "department": "Emergency Department",
+            "cases": 11
+          },
+          {
+            "doctorName": "Dr. Liu Wei Nan",
+            "hospital": "Lu'an Traditional Chinese Medicine Hospital",
+            "department": "Respiratory Medicine",
+            "cases": 6
+          },
+          {
+            "doctorName": "Dr. Zhang Chen",
+            "hospital": "Lu'an Traditional Chinese Medicine Hospital",
+            "department": "General Internal Medicine",
+            "cases": 6
+          },
+          {
+            "doctorName": "Dr. Zhang Kai",
+            "hospital": "Lu'an Traditional Chinese Medicine Hospital",
+            "department": "General Internal Medicine",
+            "cases": 6
+          },
+          {
+            "doctorName": "Dr. Huang Zheng Jun",
+            "hospital": "Soochow University Second Affiliated Hospital",
+            "department": "Respiratory Medicine",
+            "cases": 5
+          },
+          {
+            "doctorName": "Dr. Chen Yi Hui",
+            "hospital": "Chengdu Public Health Clinical Medical Center",
+            "department": "General Internal Medicine",
+            "cases": 3
+          }
+        ],
+        "relatedCases": [
+          {
+            "id": 46,
+            "type": "Respiratory Infection / Cold",
+            "age": 32,
+            "gender": "Female",
+            "department": "Respiratory Medicine",
+            "doctorName": "Dr. Liu Wei Nan",
+            "hospital": "Lu'an Traditional Chinese Medicine Hospital",
+            "content": "Respiratory Infection / Cold consultation sample for Respiratory Medicine."
+          },
+          {
+            "id": 47,
+            "type": "Respiratory Infection / Cold",
+            "age": 56,
+            "gender": "Female",
+            "department": "General Internal Medicine",
+            "doctorName": "Dr. Zhang Chen",
+            "hospital": "Lu'an Traditional Chinese Medicine Hospital",
+            "content": "Respiratory Infection / Cold consultation sample for General Internal Medicine."
+          },
+          {
+            "id": 48,
+            "type": "Respiratory Infection / Cold",
+            "age": 34,
+            "gender": "Female",
+            "department": "General Internal Medicine",
+            "doctorName": "Dr. Zhang Chen",
+            "hospital": "Lu'an Traditional Chinese Medicine Hospital",
+            "content": "Respiratory Infection / Cold consultation sample for General Internal Medicine."
+          },
+          {
+            "id": 49,
+            "type": "Respiratory Infection / Cold",
+            "age": 32,
+            "gender": "Male",
+            "department": "General Internal Medicine",
+            "doctorName": "Dr. Wan Ling Ling",
+            "hospital": "Jiujiang Fifth People's Hospital",
+            "content": "Respiratory Infection / Cold consultation sample for General Internal Medicine."
+          }
+        ],
+        "disclaimer": "Triage guidance is for preliminary routing in this course project only and does not replace an in-person diagnosis by a licensed clinician.",
+        "answer": "The symptoms are most consistent with: Respiratory Infection / Cold. Suggested departments: Respiratory Medicine, General Internal Medicine, Fever Clinic. Cough, sore throat, and congestion form a respiratory-infection pattern. Matched clues: chills, cough, fever. Monitor temperature, cough duration, breathing, and throat symptoms. Further labs may be needed if symptoms persist. Emergency risk assessment: no obvious emergency-priority warning signs were detected. You may book a regular appointment based on the recommended department. Reference doctor options are available below based on similar case samples. Triage guidance is for preliminary routing in this course project only and does not replace an in-person diagnosis by a licensed clinician.\n\n(Note: AI chat is temporarily using the built-in triage template because the language model request failed.)",
+        "aiSource": "rules-fallback"
+      },
+      "createdAt": "2026-05-26T06:23:50.633Z"
+    },
+    {
+      "id": 2,
+      "question": "hello",
+      "patientName": "",
+      "result": {
+        "disease": "General Internal Medicine Evaluation",
+        "confidence": 45,
+        "riskLevel": "Routine",
+        "warning": "Emergency risk assessment: no obvious emergency-priority warning signs were detected. You may book a regular appointment based on the recommended department.",
+        "matchedKeywords": [],
+        "recommendedDepartments": [
+          "General Internal Medicine"
+        ],
+        "primaryDepartment": "General Internal Medicine",
+        "reasoning": "The input is still broad, so general internal medicine is the first step.",
+        "advice": "A general internal medicine visit can provide an initial assessment and guide further specialty referral.",
+        "doctors": [
+          {
+            "doctorName": "Dr. Zhang Chen",
+            "hospital": "Lu'an Traditional Chinese Medicine Hospital",
+            "department": "General Internal Medicine",
+            "cases": 9
+          },
+          {
+            "doctorName": "Dr. Zhang Kai",
+            "hospital": "Lu'an Traditional Chinese Medicine Hospital",
+            "department": "General Internal Medicine",
+            "cases": 7
+          },
+          {
+            "doctorName": "Dr. Wei Yong Jian",
+            "hospital": "Jiamusi Central Hospital",
+            "department": "General Internal Medicine",
+            "cases": 4
+          },
+          {
+            "doctorName": "Dr. Weng Zhi Xiong",
+            "hospital": "Huizhou Zhong Xin People's Hospital",
+            "department": "General Internal Medicine",
+            "cases": 3
+          },
+          {
+            "doctorName": "Dr. Chen Yi Hui",
+            "hospital": "Chengdu Public Health Clinical Medical Center",
+            "department": "General Internal Medicine",
+            "cases": 3
+          },
+          {
+            "doctorName": "Dr. Guan Hui Yong",
+            "hospital": "Yangjiang Yangdong District People's Hospital",
+            "department": "General Internal Medicine",
+            "cases": 2
+          }
+        ],
+        "relatedCases": [],
+        "disclaimer": "Triage guidance is for preliminary routing in this course project only and does not replace an in-person diagnosis by a licensed clinician.",
+        "answer": "The symptoms are most consistent with: General Internal Medicine Evaluation. Suggested departments: General Internal Medicine. The input is still broad, so general internal medicine is the first step. No specific symptom keyword was confidently matched, so a general internal medicine visit is suggested first. A general internal medicine visit can provide an initial assessment and guide further specialty referral. Emergency risk assessment: no obvious emergency-priority warning signs were detected. You may book a regular appointment based on the recommended department. Reference doctor options are available below based on similar case samples. Triage guidance is for preliminary routing in this course project only and does not replace an in-person diagnosis by a licensed clinician.\n\n(Note: AI chat is temporarily using the built-in triage template because the language model request failed.)",
+        "aiSource": "rules-fallback"
+      },
+      "createdAt": "2026-05-26T06:04:16.744Z"
+    },
+    {
+      "id": 1,
+      "question": "I have a headache",
+      "patientName": "",
+      "result": {
+        "disease": "Headache / Dizziness",
+        "confidence": 96,
+        "riskLevel": "Routine",
+        "warning": "Emergency risk assessment: no obvious emergency-priority warning signs were detected. You may book a regular appointment based on the recommended department.",
+        "matchedKeywords": [
+          "headache"
+        ],
+        "recommendedDepartments": [
+          "Neurology",
+          "General Internal Medicine",
+          "Emergency Department"
+        ],
+        "primaryDepartment": "Neurology",
+        "reasoning": "Headache, dizziness, or migraine-like wording is grouped as neurological symptoms.",
+        "advice": "Headache and dizziness may relate to blood pressure, neurology, vestibular issues, sleep, or stress. Sudden severe headache or limb weakness needs urgent care.",
+        "doctors": [
+          {
+            "doctorName": "Dr. 樊新颖",
+            "hospital": "东部战区总Hospital",
+            "department": "Neurology",
+            "cases": 1
+          },
+          {
+            "doctorName": "Dr. 曹兵",
+            "hospital": "天津市第二People's Hospital",
+            "department": "Neurology",
+            "cases": 1
+          },
+          {
+            "doctorName": "Dr. 杨申",
+            "hospital": "芜湖市第一People's Hospital",
+            "department": "Neurology",
+            "cases": 1
+          },
+          {
+            "doctorName": "Dr. 张宸",
+            "hospital": "六安市Traditional Chinese Medicine Hospital",
+            "department": "General Internal Medicine",
+            "cases": 9
+          },
+          {
+            "doctorName": "Dr. 张锴",
+            "hospital": "六安市Traditional Chinese Medicine Hospital",
+            "department": "General Internal Medicine",
+            "cases": 7
+          },
+          {
+            "doctorName": "Dr. 隗永健",
+            "hospital": "佳木斯市Central Hospital",
+            "department": "General Internal Medicine",
+            "cases": 4
+          }
+        ],
+        "relatedCases": [
+          {
+            "id": 5,
+            "type": "Hypertension",
+            "age": 61,
+            "gender": "Female",
+            "department": "General Internal Medicine",
+            "doctorName": "Dr. 隗永健",
+            "hospital": "佳木斯市Central Hospital",
+            "content": "Hypertension，血压在150-190之间 目前吃了药，晨起血压在140-150之间，但还会headache，帮忙看... 目前吃了药，晨起血压在140-150之间，但还会headache，帮忙看下这个报告单，是脑子里有问题了吗？ (translated summary; original record contained Chinese clinical notes.)"
+          },
+          {
+            "id": 24,
+            "type": "Hypertension",
+            "age": 47,
+            "gender": "Female",
+            "department": "Cardiology",
+            "doctorName": "Dr. 郭艳茹",
+            "hospital": "锦州医科大学附属第三Hospital",
+            "content": "血压不稳定 做了24小时监测 颈动脉超声 血压不稳定 做了系列检查 看看需要吃药吗 血压不稳定 偶尔headache 需要吃药吗 (translated summary; original record contained Chinese clinical notes.)"
+          },
+          {
+            "id": 39,
+            "type": "Hypertension",
+            "age": 33,
+            "gender": "Female",
+            "department": "Cardiology",
+            "doctorName": "Dr. 雷荣土",
+            "hospital": "浙江省People's Hospital",
+            "content": "发现Hypertension2 years余 patient2 years余前孕晚期检查发现并确诊Hypertension，伴间断headache，dizziness，目... 现在服用琥珀酸美托洛尔缓释片和缬沙坦片，低压在90左右，我也想知道我这属于永久性Hypertension吗？ (translated summary; original record contained Chinese clinical notes.)"
+          },
+          {
+            "id": 50,
+            "type": "Respiratory Infection / Cold",
+            "age": 29,
+            "gender": "Male",
+            "department": "全科",
+            "doctorName": "Dr. 刘鹏",
+            "hospital": "医生集团-福建",
+            "content": "Respiratory Infection / Cold Respiratory Infection / Cold全身无力headache。。。。。。。。。。。。 我在4个小时内服用的两片但是第二片大概在第一片的3个半小时左右服用的有没有事 (translated summary; original record contained Chinese clinical notes.)"
+          }
+        ],
+        "disclaimer": "Triage guidance is for preliminary routing in this course project only and does not replace an in-person diagnosis by a licensed clinician.",
+        "answer": "The symptoms are most consistent with: Headache / Dizziness. Suggested departments: Neurology, General Internal Medicine, Emergency Department. Headache, dizziness, or migraine-like wording is grouped as neurological symptoms. Matched clues: headache. Headache and dizziness may relate to blood pressure, neurology, vestibular issues, sleep, or stress. Sudden severe headache or limb weakness needs urgent care. Emergency risk assessment: no obvious emergency-priority warning signs were detected. You may book a regular appointment based on the recommended department. Reference doctor options are available below based on similar case samples. Triage guidance is for preliminary routing in this course project only and does not replace an in-person diagnosis by a licensed clinician.\n\n(Note: AI chat is temporarily using the built-in triage template because the language model request failed.)",
+        "aiSource": "rules-fallback"
+      },
+      "createdAt": "2026-05-25T05:45:46.427Z"
+    }
+  ]
+}
